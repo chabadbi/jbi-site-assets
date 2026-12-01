@@ -1,54 +1,66 @@
 /* Year End Drive 2026 — custom styling for jewishbi.com (ChabadOne form aid 7650648)
    Palette: cream / bronze / deep green. Fonts: Fraunces (headings), Inter (body).
+   Scoped to the Year End Drive page only: every rule requires the giving-levels
+   field (#cid_13), which exists only on that page, via body:has(#cid_13).
    Load with Google Fonts:
    https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap
 */
 
-body { background:#f6f1e4 !important; }
+body:has(#cid_13) { background:#f6f1e4 !important; }
 
 /* Page layout: widen and center the ChabadOne content column */
-#co_content_container.content, #co_body_container, .co_content_container.local_content,
-#ContentBody, article.content.js-content, .body_wrapper.co_body {
+body:has(#cid_13) #co_content_container.content,
+body:has(#cid_13) #co_body_container,
+body:has(#cid_13) .co_content_container.local_content,
+body:has(#cid_13) #ContentBody,
+body:has(#cid_13) article.content.js-content,
+body:has(#cid_13) .body_wrapper.co_body {
   margin-left:auto !important; margin-right:auto !important; float:none !important;
 }
-#co_content_container, #co_body_container, #ContentBody, article.content.js-content,
-div#co_content_container.content, .co_content_container.local_content {
+body:has(#cid_13) #co_content_container,
+body:has(#cid_13) #co_body_container,
+body:has(#cid_13) #ContentBody,
+body:has(#cid_13) article.content.js-content,
+body:has(#cid_13) div#co_content_container.content,
+body:has(#cid_13) .co_content_container.local_content {
   width:1120px !important; max-width:94vw !important;
 }
-#ContentBody, #cco_body { width:100% !important; }
+body:has(#cid_13) #ContentBody, body:has(#cid_13) #cco_body { width:100% !important; }
 
 /* Title */
-.article-header, .article-header__inner, header { text-align:center !important; }
-h1.article-header__title, h1.js-article-title {
+body:has(#cid_13) .article-header,
+body:has(#cid_13) .article-header__inner,
+body:has(#cid_13) header { text-align:center !important; }
+body:has(#cid_13) h1.article-header__title, body:has(#cid_13) h1.js-article-title {
   font-family:'Fraunces',Georgia,serif !important; color:#23402e !important;
   font-size:46px !important; font-weight:700 !important; letter-spacing:-.5px !important;
   text-align:center !important; line-height:1.15 !important;
   margin-left:auto !important; margin-right:auto !important;
 }
-h1.article-header__title::after, h1.js-article-title::after {
+body:has(#cid_13) h1.article-header__title::after, body:has(#cid_13) h1.js-article-title::after {
   content:""; display:block; width:76px; height:3px; background:#b08d57;
   margin:16px auto 4px; border-radius:2px;
 }
 
 /* Form card */
-form.userform-form { width:100% !important; max-width:100% !important; }
-form.userform-form .form-all {
+body:has(#cid_13) form.userform-form { width:100% !important; max-width:100% !important; }
+body:has(#cid_13) form.userform-form .form-all {
   max-width:1060px !important; margin:22px auto !important;
   background:#fffdf6 !important; border:1px solid #e3d7b8 !important;
   border-radius:18px !important; padding:44px 48px !important;
   box-shadow:0 12px 38px rgba(35,64,46,.13) !important;
   font-family:'Inter',Arial,sans-serif !important;
 }
-form.userform-form li.form-line { width:100% !important; }
-.form-input-wide, .form-input { width:100% !important; }
-img.form-image { max-width:100% !important; height:auto !important; display:block !important; margin:0 auto !important; border-radius:12px !important; }
+body:has(#cid_13) form.userform-form li.form-line { width:100% !important; }
+body:has(#cid_13) .form-input-wide, body:has(#cid_13) .form-input { width:100% !important; }
+body:has(#cid_13) img.form-image { max-width:100% !important; height:auto !important; display:block !important; margin:0 auto !important; border-radius:12px !important; }
 
-form.userform-form label { font-family:'Inter',Arial,sans-serif !important; }
-li.form-line > label, li.form-line > .form-label-left label {
+body:has(#cid_13) form.userform-form label { font-family:'Inter',Arial,sans-serif !important; }
+body:has(#cid_13) li.form-line > label, body:has(#cid_13) li.form-line > .form-label-left label {
   color:#2c2a24 !important; font-weight:600 !important; font-size:15px !important;
 }
 #cid_12 .form-html p { text-align:center !important; max-width:720px !important; margin-left:auto !important; margin-right:auto !important; }
-.form-html, .form-all p, article p {
+body:has(#cid_13) .form-html, body:has(#cid_13) .form-all p, body:has(#cid_13) article p {
   font-family:'Inter',Arial,sans-serif !important; color:#403c33 !important;
   font-size:17px !important; line-height:1.65 !important;
 }
@@ -77,15 +89,17 @@ li.form-line > label, li.form-line > .form-label-left label {
 #cid_13 [style*="#b08d57"], #cid_13 [style*="#B08D57"] { color:#6f5a33 !important; }
 
 /* Inputs */
-.form-all input[type=text], .form-all input[type=email], .form-all input[type=tel], .form-all input[type=number], .form-all textarea {
+body:has(#cid_13) .form-all input[type=text], body:has(#cid_13) .form-all input[type=email],
+body:has(#cid_13) .form-all input[type=tel], body:has(#cid_13) .form-all input[type=number],
+body:has(#cid_13) .form-all textarea {
   border:1px solid #d8cdb0 !important; border-radius:9px !important; padding:11px 13px !important;
   font-family:'Inter',Arial,sans-serif !important; font-size:15px !important; background:#fff !important;
 }
-.form-all input:focus, .form-all textarea:focus { border-color:#23402e !important; outline:none !important; box-shadow:0 0 0 3px rgba(35,64,46,.14) !important; }
-.form-checkbox-item label, .form-radio-item label { font-weight:400 !important; }
+body:has(#cid_13) .form-all input:focus, body:has(#cid_13) .form-all textarea:focus { border-color:#23402e !important; outline:none !important; box-shadow:0 0 0 3px rgba(35,64,46,.14) !important; }
+body:has(#cid_13) .form-checkbox-item label, body:has(#cid_13) .form-radio-item label { font-weight:400 !important; }
 
 /* Give Now button */
-button#input_15.form-submit-button, .form-submit-button {
+body:has(#cid_13) button#input_15.form-submit-button, body:has(#cid_13) .form-submit-button {
   font-family:'Inter',Arial,sans-serif !important; font-size:19px !important; font-weight:700 !important;
   letter-spacing:.05em !important; text-transform:uppercase !important;
   background:#23402e !important; color:#fff !important; border:none !important;
@@ -93,11 +107,11 @@ button#input_15.form-submit-button, .form-submit-button {
   box-shadow:0 8px 22px rgba(35,64,46,.28) !important; cursor:pointer !important;
   transition:background .15s ease, transform .15s ease !important;
 }
-button#input_15.form-submit-button:hover, .form-submit-button:hover { background:#18301f !important; transform:translateY(-1px) !important; }
+body:has(#cid_13) button#input_15.form-submit-button:hover, body:has(#cid_13) .form-submit-button:hover { background:#18301f !important; transform:translateY(-1px) !important; }
 
 /* Phone */
 @media (max-width:640px){
-  form.userform-form .form-all { padding:24px 18px !important; margin:10px 8px !important; }
-  h1.article-header__title, h1.js-article-title { font-size:34px !important; }
+  body:has(#cid_13) form.userform-form .form-all { padding:24px 18px !important; margin:10px 8px !important; }
+  body:has(#cid_13) h1.article-header__title, body:has(#cid_13) h1.js-article-title { font-size:34px !important; }
   #cid_13 .form-single-column { grid-template-columns:1fr !important; }
 }
